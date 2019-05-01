@@ -15,4 +15,7 @@ npm install --save-dev typescript gulp gulp-typescript
 
 ### 学习资料
 《TypeScript 入门教程》：https://ts.xcatliu.com/
+
 《ASP.NET Core 使用 TypeScript》：https://www.tslang.cn/docs/handbook/asp-net-core.html
+
+《Vue TypeScript 支持》：https://cn.vuejs.org/v2/guide/typescript.html
