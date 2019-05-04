@@ -22,4 +22,8 @@ npm install --save-dev typescript gulp gulp-typescript
 
 gulp 官方入门教程：https://gulpjs.com/docs/en/getting-started/quick-start
 
+
+### Yarn
 yarn 安装说明：https://yarnpkg.com/zh-Hans/docs/install#windows-stable
+
+也可以使用 npm 安装：`npm install -g yarn`
